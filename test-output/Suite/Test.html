@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>5/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>41/11/0</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Jan 07 19:04:25 IST 2026</td>
+<td>Started on:</td><td>Wed Jan 07 20:57:04 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>14 seconds (14334 ms)</td>
+<tr><td>Total time:</td><td>277 seconds (277652 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,478 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.MonitorTest.verifyPreviousbuttonOnFirstPage()'><b>verifyPreviousbuttonOnFirstPage</b><br>Test class: tests.MonitorTest</td>
+<td><div><pre>java.lang.AssertionError: The following asserts failed:
+	Previous button should NOT be displayed on the first page
+	at tests.MonitorTest.verifyPreviousbuttonOnFirstPage(MonitorTest.java:48)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1985178707", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1985178707'><pre>java.lang.AssertionError: The following asserts failed:
+	Previous button should NOT be displayed on the first page
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at tests.MonitorTest.verifyPreviousbuttonOnFirstPage(MonitorTest.java:48)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>1</td>
+<td>tests.MonitorTest@ba2f4ec</td></tr>
+<tr>
+<td title='tests.SignupTest.longusername()'><b>longusername</b><br>Test class: tests.SignupTest</td>
+<td><div><pre>java.lang.AssertionError: Expected Username is too long. user but got: This user already exist. expected [true] but found [false]
+	at pages.SignupPage.longUsername(SignupPage.java:105)
+	at tests.SignupTest.longusername(SignupTest.java:71)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace14295722", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace14295722'><pre>java.lang.AssertionError: Expected Username is too long. user but got: This user already exist. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at pages.SignupPage.longUsername(SignupPage.java:105)
+	at tests.SignupTest.longusername(SignupTest.java:71)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>3</td>
+<td>tests.SignupTest@55fe41ea</td></tr>
+<tr>
+<td title='tests.ContactTest.InvalidEmail()'><b>InvalidEmail</b><br>Test class: tests.ContactTest</td>
+<td><div><pre>java.lang.AssertionError: Please fill in fields !!.. but got: Thanks for the message!! expected [true] but found [false]
+	at pages.ContactPage.EmptyEmailEmptyNameEmptyMessage(ContactPage.java:188)
+	at tests.ContactTest.InvalidEmail(ContactTest.java:73)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace373342545", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace373342545'><pre>java.lang.AssertionError: Please fill in fields !!.. but got: Thanks for the message!! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at pages.ContactPage.EmptyEmailEmptyNameEmptyMessage(ContactPage.java:188)
+	at tests.ContactTest.InvalidEmail(ContactTest.java:73)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>8</td>
+<td>tests.ContactTest@2cd76f31</td></tr>
+<tr>
+<td title='tests.AddToCartTest.verifyaddtoToCartPage()'><b>verifyaddtoToCartPage</b><br>Test class: tests.AddToCartTest</td>
+<td><div><pre>java.lang.AssertionError: The following asserts failed:
+	Expected alert did not appear
+	at tests.AddToCartTest.verifyaddtoToCartPage(AddToCartTest.java:60)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace411114562", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace411114562'><pre>java.lang.AssertionError: The following asserts failed:
+	Expected alert did not appear
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at tests.AddToCartTest.verifyaddtoToCartPage(AddToCartTest.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>tests.AddToCartTest@fbd1f6</td></tr>
+<tr>
+<td title='tests.ContactTest.EmptyEmailNameMessage()'><b>EmptyEmailNameMessage</b><br>Test class: tests.ContactTest</td>
+<td><div><pre>java.lang.AssertionError: Please fill in email id !!.. but got: Thanks for the message!! expected [true] but found [false]
+	at pages.ContactPage.EmptyEmail(ContactPage.java:106)
+	at tests.ContactTest.EmptyEmailNameMessage(ContactTest.java:47)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2139266166", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2139266166'><pre>java.lang.AssertionError: Please fill in email id !!.. but got: Thanks for the message!! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at pages.ContactPage.EmptyEmail(ContactPage.java:106)
+	at tests.ContactTest.EmptyEmailNameMessage(ContactTest.java:47)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>1</td>
+<td>tests.ContactTest@2cd76f31</td></tr>
+<tr>
+<td title='tests.SignupTest.validusername()'><b>validusername</b><br>Test class: tests.SignupTest</td>
+<td><div><pre>java.lang.AssertionError: Expected Sign up successful. user but got: This user already exist. expected [true] but found [false]
+	at pages.SignupPage.validUsername(SignupPage.java:67)
+	at tests.SignupTest.validusername(SignupTest.java:28)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1905699057", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1905699057'><pre>java.lang.AssertionError: Expected Sign up successful. user but got: This user already exist. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at pages.SignupPage.validUsername(SignupPage.java:67)
+	at tests.SignupTest.validusername(SignupTest.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>3</td>
+<td>tests.SignupTest@55fe41ea</td></tr>
+<tr>
+<td title='tests.AddToCartTest.verifyCartSum()'><b>verifyCartSum</b><br>Test class: tests.AddToCartTest</td>
+<td><div><pre>java.lang.AssertionError: Cart total should be 2400 when two sonyviaoi5 and nokialumina 1520 are added expected [2400] but found [4800]
+	at pages.AddToCartPage.verifycartsum(AddToCartPage.java:157)
+	at tests.AddToCartTest.verifyCartSum(AddToCartTest.java:122)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace812012641", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace812012641'><pre>java.lang.AssertionError: Cart total should be 2400 when two sonyviaoi5 and nokialumina 1520 are added expected [2400] but found [4800]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at pages.AddToCartPage.verifycartsum(AddToCartPage.java:157)
+	at tests.AddToCartTest.verifyCartSum(AddToCartTest.java:122)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>11</td>
+<td>tests.AddToCartTest@fbd1f6</td></tr>
+<tr>
+<td title='tests.ContactTest.EmptyEmailEmptyNameEmptyMsg()'><b>EmptyEmailEmptyNameEmptyMsg</b><br>Test class: tests.ContactTest</td>
+<td><div><pre>java.lang.AssertionError: Please fill in fields !!.. but got: Thanks for the message!! expected [true] but found [false]
+	at pages.ContactPage.EmptyEmailEmptyNameEmptyMessage(ContactPage.java:188)
+	at tests.ContactTest.EmptyEmailEmptyNameEmptyMsg(ContactTest.java:60)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1710591086", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1710591086'><pre>java.lang.AssertionError: Please fill in fields !!.. but got: Thanks for the message!! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at pages.ContactPage.EmptyEmailEmptyNameEmptyMessage(ContactPage.java:188)
+	at tests.ContactTest.EmptyEmailEmptyNameEmptyMsg(ContactTest.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>2</td>
+<td>tests.ContactTest@2cd76f31</td></tr>
+<tr>
+<td title='tests.SignupTest.weakpassword()'><b>weakpassword</b><br>Test class: tests.SignupTest</td>
+<td><div><pre>java.lang.AssertionError: Expected Weak Password. user but got: This user already exist. expected [true] but found [false]
+	at pages.SignupPage.weakpassword(SignupPage.java:144)
+	at tests.SignupTest.weakpassword(SignupTest.java:63)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace320577541", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace320577541'><pre>java.lang.AssertionError: Expected Weak Password. user but got: This user already exist. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at pages.SignupPage.weakpassword(SignupPage.java:144)
+	at tests.SignupTest.weakpassword(SignupTest.java:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>2</td>
+<td>tests.SignupTest@55fe41ea</td></tr>
+<tr>
+<td title='tests.LaptopTest.verifyPreviousbuttonOnFirstPage()'><b>verifyPreviousbuttonOnFirstPage</b><br>Test class: tests.LaptopTest</td>
+<td><div><pre>java.lang.AssertionError: The following asserts failed:
+	Previous button should be disabled on the first page
+	at tests.LaptopTest.verifyPreviousbuttonOnFirstPage(LaptopTest.java:45)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace932312334", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace932312334'><pre>java.lang.AssertionError: The following asserts failed:
+	Previous button should be disabled on the first page
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at tests.LaptopTest.verifyPreviousbuttonOnFirstPage(LaptopTest.java:45)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>1</td>
+<td>tests.LaptopTest@49438269</td></tr>
+<tr>
+<td title='tests.AddToCartTest.verifyEmptyCart()'><b>verifyEmptyCart</b><br>Test class: tests.AddToCartTest</td>
+<td><div><pre>java.lang.AssertionError: Cart total should be 0 when empty expected [0] but found []
+	at pages.AddToCartPage.verifyEmptyCart(AddToCartPage.java:133)
+	at tests.AddToCartTest.verifyEmptyCart(AddToCartTest.java:40)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace671963778", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace671963778'><pre>java.lang.AssertionError: Cart total should be 0 when empty expected [0] but found []
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at pages.AddToCartPage.verifyEmptyCart(AddToCartPage.java:133)
+	at tests.AddToCartTest.verifyEmptyCart(AddToCartTest.java:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>tests.AddToCartTest@fbd1f6</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,30 +548,210 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='tests.LoginTest.verifyinvalidusernameLogin()'><b>verifyinvalidusernameLogin</b><br>Test class: tests.LoginTest</td>
+<td title='tests.LaptopTest.verifyNavigationToLaptopPage()'><b>verifyNavigationToLaptopPage</b><br>Test class: tests.LaptopTest</td>
 <td></td>
-<td>2</td>
-<td>tests.LoginTest@6150c3ec</td></tr>
+<td>4</td>
+<td>tests.LaptopTest@49438269</td></tr>
 <tr>
-<td title='tests.LoginTest.verifyLoginWindow()'><b>verifyLoginWindow</b><br>Test class: tests.LoginTest</td>
+<td title='tests.PhonesTest.Verify_scroll()'><b>Verify_scroll</b><br>Test class: tests.PhonesTest</td>
 <td></td>
-<td>2</td>
-<td>tests.LoginTest@6150c3ec</td></tr>
+<td>3</td>
+<td>tests.PhonesTest@1c1bbc4e</td></tr>
+<tr>
+<td title='tests.SignupTest.verifySignupWindow()'><b>verifySignupWindow</b><br>Test class: tests.SignupTest</td>
+<td></td>
+<td>15</td>
+<td>tests.SignupTest@55fe41ea</td></tr>
+<tr>
+<td title='tests.AddToCartTest.verifyaddingmultipleproductstoToCartPage()'><b>verifyaddingmultipleproductstoToCartPage</b><br>Test class: tests.AddToCartTest</td>
+<td></td>
+<td>8</td>
+<td>tests.AddToCartTest@fbd1f6</td></tr>
+<tr>
+<td title='tests.LaptopTest.verifyNextbuttonWorks()'><b>verifyNextbuttonWorks</b><br>Test class: tests.LaptopTest</td>
+<td></td>
+<td>0</td>
+<td>tests.LaptopTest@49438269</td></tr>
+<tr>
+<td title='tests.PhonesTest.verifyProductTile()'><b>verifyProductTile</b><br>Test class: tests.PhonesTest</td>
+<td></td>
+<td>17</td>
+<td>tests.PhonesTest@1c1bbc4e</td></tr>
+<tr>
+<td title='tests.MonitorTest.verifyContentsOfLaptopPage()'><b>verifyContentsOfLaptopPage</b><br>Test class: tests.MonitorTest</td>
+<td></td>
+<td>15</td>
+<td>tests.MonitorTest@ba2f4ec</td></tr>
 <tr>
 <td title='tests.LoginTest.verifyvalidLoginWindow()'><b>verifyvalidLoginWindow</b><br>Test class: tests.LoginTest</td>
 <td></td>
 <td>4</td>
-<td>tests.LoginTest@6150c3ec</td></tr>
+<td>tests.LoginTest@4b2bac3f</td></tr>
+<tr>
+<td title='tests.AboutTest.verifyNavigationToAboutPage()'><b>verifyNavigationToAboutPage</b><br>Test class: tests.AboutTest</td>
+<td></td>
+<td>2</td>
+<td>tests.AboutTest@40005471</td></tr>
+<tr>
+<td title='tests.LoginTest.verifyinvalidusernameLogin()'><b>verifyinvalidusernameLogin</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@4b2bac3f</td></tr>
+<tr>
+<td title='tests.PhonesTest.verifyPreviousbuttonOnFirstPage()'><b>verifyPreviousbuttonOnFirstPage</b><br>Test class: tests.PhonesTest</td>
+<td></td>
+<td>0</td>
+<td>tests.PhonesTest@1c1bbc4e</td></tr>
+<tr>
+<td title='tests.HmTest.verifyAboutModal()'><b>verifyAboutModal</b><br>Test class: tests.HmTest</td>
+<td></td>
+<td>1</td>
+<td>tests.HmTest@367ffa75</td></tr>
+<tr>
+<td title='tests.ContactTest.ValidEmailNameMessage()'><b>ValidEmailNameMessage</b><br>Test class: tests.ContactTest</td>
+<td></td>
+<td>1</td>
+<td>tests.ContactTest@2cd76f31</td></tr>
+<tr>
+<td title='tests.LaptopTest.verifyProductTile()'><b>verifyProductTile</b><br>Test class: tests.LaptopTest</td>
+<td></td>
+<td>22</td>
+<td>tests.LaptopTest@49438269</td></tr>
+<tr>
+<td title='tests.PhonesTest.verifyContentsOfPhonePage()'><b>verifyContentsOfPhonePage</b><br>Test class: tests.PhonesTest</td>
+<td></td>
+<td>0</td>
+<td>tests.PhonesTest@1c1bbc4e</td></tr>
+<tr>
+<td title='tests.AddToCartTest.verifyNavigationToCartPage()'><b>verifyNavigationToCartPage</b><br>Test class: tests.AddToCartTest</td>
+<td></td>
+<td>1</td>
+<td>tests.AddToCartTest@fbd1f6</td></tr>
+<tr>
+<td title='tests.LoginTest.verifyLoginWindow()'><b>verifyLoginWindow</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginTest@4b2bac3f</td></tr>
+<tr>
+<td title='tests.SignupTest.duplicatevalidusername()'><b>duplicatevalidusername</b><br>Test class: tests.SignupTest</td>
+<td></td>
+<td>1</td>
+<td>tests.SignupTest@55fe41ea</td></tr>
+<tr>
+<td title='tests.ContactTest.close()'><b>close</b><br>Test class: tests.ContactTest</td>
+<td></td>
+<td>2</td>
+<td>tests.ContactTest@2cd76f31</td></tr>
+<tr>
+<td title='tests.MonitorTest.verifyProductTile()'><b>verifyProductTile</b><br>Test class: tests.MonitorTest</td>
+<td></td>
+<td>3</td>
+<td>tests.MonitorTest@ba2f4ec</td></tr>
+<tr>
+<td title='tests.SignupTest.emptyusername()'><b>emptyusername</b><br>Test class: tests.SignupTest</td>
+<td></td>
+<td>1</td>
+<td>tests.SignupTest@55fe41ea</td></tr>
 <tr>
 <td title='tests.LoginTest.emptyUsernamePasswordlogin()'><b>emptyUsernamePasswordlogin</b><br>Test class: tests.LoginTest</td>
 <td></td>
 <td>1</td>
-<td>tests.LoginTest@6150c3ec</td></tr>
+<td>tests.LoginTest@4b2bac3f</td></tr>
+<tr>
+<td title='tests.MonitorTest.VerifyProduct_Details()'><b>VerifyProduct_Details</b><br>Test class: tests.MonitorTest</td>
+<td></td>
+<td>3</td>
+<td>tests.MonitorTest@ba2f4ec</td></tr>
+<tr>
+<td title='tests.SignupTest.emptypsw()'><b>emptypsw</b><br>Test class: tests.SignupTest</td>
+<td></td>
+<td>1</td>
+<td>tests.SignupTest@55fe41ea</td></tr>
+<tr>
+<td title='tests.LaptopTest.verifyContentsOfLaptopPage()'><b>verifyContentsOfLaptopPage</b><br>Test class: tests.LaptopTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LaptopTest@49438269</td></tr>
+<tr>
+<td title='tests.HmTest.verifyHomePageLoad()'><b>verifyHomePageLoad</b><br>Test class: tests.HmTest</td>
+<td></td>
+<td>0</td>
+<td>tests.HmTest@367ffa75</td></tr>
+<tr>
+<td title='tests.PhonesTest.verifyNavigationToPhonePage()'><b>verifyNavigationToPhonePage</b><br>Test class: tests.PhonesTest</td>
+<td></td>
+<td>1</td>
+<td>tests.PhonesTest@1c1bbc4e</td></tr>
+<tr>
+<td title='tests.SignupTest.closeSignup()'><b>closeSignup</b><br>Test class: tests.SignupTest</td>
+<td></td>
+<td>1</td>
+<td>tests.SignupTest@55fe41ea</td></tr>
+<tr>
+<td title='tests.PhonesTest.VerifyPhone_Details()'><b>VerifyPhone_Details</b><br>Test class: tests.PhonesTest</td>
+<td></td>
+<td>16</td>
+<td>tests.PhonesTest@1c1bbc4e</td></tr>
+<tr>
+<td title='tests.PhonesTest.verifyNextbuttonWorks()'><b>verifyNextbuttonWorks</b><br>Test class: tests.PhonesTest</td>
+<td></td>
+<td>16</td>
+<td>tests.PhonesTest@1c1bbc4e</td></tr>
+<tr>
+<td title='tests.ContactTest.verifyNavigationToContactPage()'><b>verifyNavigationToContactPage</b><br>Test class: tests.ContactTest</td>
+<td></td>
+<td>0</td>
+<td>tests.ContactTest@2cd76f31</td></tr>
+<tr>
+<td title='tests.LaptopTest.Verify_scroll()'><b>Verify_scroll</b><br>Test class: tests.LaptopTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LaptopTest@49438269</td></tr>
+<tr>
+<td title='tests.AboutTest.verifytestVideoPlayback()'><b>verifytestVideoPlayback</b><br>Test class: tests.AboutTest</td>
+<td></td>
+<td>0</td>
+<td>tests.AboutTest@40005471</td></tr>
+<tr>
+<td title='tests.HmTest.verifyProductCategories()'><b>verifyProductCategories</b><br>Test class: tests.HmTest</td>
+<td></td>
+<td>0</td>
+<td>tests.HmTest@367ffa75</td></tr>
+<tr>
+<td title='tests.HmTest.verifyNavBarLinks()'><b>verifyNavBarLinks</b><br>Test class: tests.HmTest</td>
+<td></td>
+<td>0</td>
+<td>tests.HmTest@367ffa75</td></tr>
+<tr>
+<td title='tests.HmTest.verifyContactModal()'><b>verifyContactModal</b><br>Test class: tests.HmTest</td>
+<td></td>
+<td>1</td>
+<td>tests.HmTest@367ffa75</td></tr>
+<tr>
+<td title='tests.MonitorTest.verifyNavigationToPhonePage()'><b>verifyNavigationToPhonePage</b><br>Test class: tests.MonitorTest</td>
+<td></td>
+<td>1</td>
+<td>tests.MonitorTest@ba2f4ec</td></tr>
 <tr>
 <td title='tests.LoginTest.logoutAccount()'><b>logoutAccount</b><br>Test class: tests.LoginTest</td>
 <td></td>
-<td>4</td>
-<td>tests.LoginTest@6150c3ec</td></tr>
+<td>37</td>
+<td>tests.LoginTest@4b2bac3f</td></tr>
+<tr>
+<td title='tests.MonitorTest.Verify_scroll()'><b>Verify_scroll</b><br>Test class: tests.MonitorTest</td>
+<td></td>
+<td>1</td>
+<td>tests.MonitorTest@ba2f4ec</td></tr>
+<tr>
+<td title='tests.AddToCartTest.verifyloginAddtoToCartPage()'><b>verifyloginAddtoToCartPage</b><br>Test class: tests.AddToCartTest</td>
+<td></td>
+<td>7</td>
+<td>tests.AddToCartTest@fbd1f6</td></tr>
+<tr>
+<td title='tests.LaptopTest.VerifyProduct_Details()'><b>VerifyProduct_Details</b><br>Test class: tests.LaptopTest</td>
+<td></td>
+<td>7</td>
+<td>tests.LaptopTest@49438269</td></tr>
 </table><p>
 </body>
 </html>

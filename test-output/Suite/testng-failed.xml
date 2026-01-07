@@ -3,13 +3,45 @@
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
     <classes>
+      <class name="tests.SignupTest">
+        <methods>
+          <include name="validusername"/>
+          <include name="closeBrowser"/>
+          <include name="weakpassword"/>
+          <include name="longusername"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- tests.SignupTest -->
+      <class name="tests.MonitorTest">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="verifyPreviousbuttonOnFirstPage"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- tests.MonitorTest -->
+      <class name="tests.LaptopTest">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="verifyPreviousbuttonOnFirstPage"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- tests.LaptopTest -->
+      <class name="tests.AddToCartTest">
+        <methods>
+          <include name="verifyaddtoToCartPage"/>
+          <include name="closeBrowser"/>
+          <include name="verifyEmptyCart"/>
+          <include name="verifyCartSum"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- tests.AddToCartTest -->
       <class name="tests.ContactTest">
         <methods>
-          <include name="EmptyEmailEmptyNameEmptyMsg"/>
           <include name="closeBrowser"/>
+          <include name="EmptyEmailEmptyNameEmptyMsg"/>
           <include name="EmptyEmailNameMessage"/>
-          <include name="launchBrowser"/>
           <include name="InvalidEmail"/>
+          <include name="launchBrowser"/>
         </methods>
       </class> <!-- tests.ContactTest -->
     </classes>

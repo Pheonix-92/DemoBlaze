@@ -4,6 +4,14 @@
   <test thread-count="1" name="Test">
     <classes>
        <class name="tests.LoginTest"/>
+       <class name="tests.AboutTest"/>
+       <class name="tests.ContactTest"/>
+       <class name="tests.HmTest"/>
+       <class name="tests.LaptopTest"/>
+       <class name="tests.MonitorTest"/>
+       <class name="tests.PhonesTest"/>
+       <class name="tests.SignupTest"/>
+       <class name="tests.AddToCartTest"/>
     
      
       

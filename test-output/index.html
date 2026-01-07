@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 11 failed tests</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Suite" class="navigator-link">
-              <span class="suite-name border-passed">Suite</span>
+              <span class="suite-name border-failed">Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -92,7 +92,71 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">5 methods,   5 passed</span>
+                    <span class="method-stats">52 methods, 11 failed,   41 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.ContactTest" class="method navigator-link" hash-for-method="EmptyEmailEmptyNameEmptyMsg">EmptyEmailEmptyNameEmptyMsg</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.ContactTest" class="method navigator-link" hash-for-method="EmptyEmailNameMessage">EmptyEmailNameMessage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.ContactTest" class="method navigator-link" hash-for-method="InvalidEmail">InvalidEmail</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignupTest" class="method navigator-link" hash-for-method="longusername">longusername</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignupTest" class="method navigator-link" hash-for-method="validusername">validusername</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AddToCartTest" class="method navigator-link" hash-for-method="verifyCartSum">verifyCartSum</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AddToCartTest" class="method navigator-link" hash-for-method="verifyEmptyCart">verifyEmptyCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.MonitorTest" class="method navigator-link" hash-for-method="verifyPreviousbuttonOnFirstPage">verifyPreviousbuttonOnFirstPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.LaptopTest" class="method navigator-link" hash-for-method="verifyPreviousbuttonOnFirstPage">verifyPreviousbuttonOnFirstPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AddToCartTest" class="method navigator-link" hash-for-method="verifyaddtoToCartPage">verifyaddtoToCartPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignupTest" class="method navigator-link" hash-for-method="weakpassword">weakpassword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Suite -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,7 +167,67 @@
                     <div class="method-list-content passed suite-Suite">
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.ContactTest" class="method navigator-link" hash-for-method="ValidEmailNameMessage">ValidEmailNameMessage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.PhonesTest" class="method navigator-link" hash-for-method="VerifyPhone_Details">VerifyPhone_Details</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.MonitorTest" class="method navigator-link" hash-for-method="VerifyProduct_Details">VerifyProduct_Details</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.LaptopTest" class="method navigator-link" hash-for-method="VerifyProduct_Details">VerifyProduct_Details</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.PhonesTest" class="method navigator-link" hash-for-method="Verify_scroll">Verify_scroll</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.LaptopTest" class="method navigator-link" hash-for-method="Verify_scroll">Verify_scroll</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.MonitorTest" class="method navigator-link" hash-for-method="Verify_scroll">Verify_scroll</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.ContactTest" class="method navigator-link" hash-for-method="close">close</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignupTest" class="method navigator-link" hash-for-method="closeSignup">closeSignup</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignupTest" class="method navigator-link" hash-for-method="duplicatevalidusername">duplicatevalidusername</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="tests.LoginTest" class="method navigator-link" hash-for-method="emptyUsernamePasswordlogin">emptyUsernamePasswordlogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignupTest" class="method navigator-link" hash-for-method="emptypsw">emptypsw</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignupTest" class="method navigator-link" hash-for-method="emptyusername">emptyusername</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -113,12 +237,132 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.HmTest" class="method navigator-link" hash-for-method="verifyAboutModal">verifyAboutModal</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.HmTest" class="method navigator-link" hash-for-method="verifyContactModal">verifyContactModal</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.MonitorTest" class="method navigator-link" hash-for-method="verifyContentsOfLaptopPage">verifyContentsOfLaptopPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.LaptopTest" class="method navigator-link" hash-for-method="verifyContentsOfLaptopPage">verifyContentsOfLaptopPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.PhonesTest" class="method navigator-link" hash-for-method="verifyContentsOfPhonePage">verifyContentsOfPhonePage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.HmTest" class="method navigator-link" hash-for-method="verifyHomePageLoad">verifyHomePageLoad</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="tests.LoginTest" class="method navigator-link" hash-for-method="verifyLoginWindow">verifyLoginWindow</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.HmTest" class="method navigator-link" hash-for-method="verifyNavBarLinks">verifyNavBarLinks</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AboutTest" class="method navigator-link" hash-for-method="verifyNavigationToAboutPage">verifyNavigationToAboutPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AddToCartTest" class="method navigator-link" hash-for-method="verifyNavigationToCartPage">verifyNavigationToCartPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.ContactTest" class="method navigator-link" hash-for-method="verifyNavigationToContactPage">verifyNavigationToContactPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.LaptopTest" class="method navigator-link" hash-for-method="verifyNavigationToLaptopPage">verifyNavigationToLaptopPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.PhonesTest" class="method navigator-link" hash-for-method="verifyNavigationToPhonePage">verifyNavigationToPhonePage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.MonitorTest" class="method navigator-link" hash-for-method="verifyNavigationToPhonePage">verifyNavigationToPhonePage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.LaptopTest" class="method navigator-link" hash-for-method="verifyNextbuttonWorks">verifyNextbuttonWorks</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.PhonesTest" class="method navigator-link" hash-for-method="verifyNextbuttonWorks">verifyNextbuttonWorks</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.PhonesTest" class="method navigator-link" hash-for-method="verifyPreviousbuttonOnFirstPage">verifyPreviousbuttonOnFirstPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.HmTest" class="method navigator-link" hash-for-method="verifyProductCategories">verifyProductCategories</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.PhonesTest" class="method navigator-link" hash-for-method="verifyProductTile">verifyProductTile</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.LaptopTest" class="method navigator-link" hash-for-method="verifyProductTile">verifyProductTile</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.MonitorTest" class="method navigator-link" hash-for-method="verifyProductTile">verifyProductTile</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignupTest" class="method navigator-link" hash-for-method="verifySignupWindow">verifySignupWindow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AddToCartTest" class="method navigator-link" hash-for-method="verifyaddingmultipleproductstoToCartPage">verifyaddingmultipleproductstoToCartPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="tests.LoginTest" class="method navigator-link" hash-for-method="verifyinvalidusernameLogin">verifyinvalidusernameLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AddToCartTest" class="method navigator-link" hash-for-method="verifyloginAddtoToCartPage">verifyloginAddtoToCartPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AboutTest" class="method navigator-link" hash-for-method="verifytestVideoPlayback">verifytestVideoPlayback</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -138,6 +382,297 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.SignupTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="longusername">
+                  </a> <!-- longusername -->
+                  <span class="method-name">longusername</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected Username is too long. user but got: This user already exist. expected [true] but found [false]
+	at pages.SignupPage.longUsername(SignupPage.java:105)
+	at tests.SignupTest.longusername(SignupTest.java:71)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="validusername">
+                  </a> <!-- validusername -->
+                  <span class="method-name">validusername</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected Sign up successful. user but got: This user already exist. expected [true] but found [false]
+	at pages.SignupPage.validUsername(SignupPage.java:67)
+	at tests.SignupTest.validusername(SignupTest.java:28)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="weakpassword">
+                  </a> <!-- weakpassword -->
+                  <span class="method-name">weakpassword</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected Weak Password. user but got: This user already exist. expected [true] but found [false]
+	at pages.SignupPage.weakpassword(SignupPage.java:144)
+	at tests.SignupTest.weakpassword(SignupTest.java:63)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.MonitorTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPreviousbuttonOnFirstPage">
+                  </a> <!-- verifyPreviousbuttonOnFirstPage -->
+                  <span class="method-name">verifyPreviousbuttonOnFirstPage</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	Previous button should NOT be displayed on the first page
+	at tests.MonitorTest.verifyPreviousbuttonOnFirstPage(MonitorTest.java:48)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.LaptopTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPreviousbuttonOnFirstPage">
+                  </a> <!-- verifyPreviousbuttonOnFirstPage -->
+                  <span class="method-name">verifyPreviousbuttonOnFirstPage</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	Previous button should be disabled on the first page
+	at tests.LaptopTest.verifyPreviousbuttonOnFirstPage(LaptopTest.java:45)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.AddToCartTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCartSum">
+                  </a> <!-- verifyCartSum -->
+                  <span class="method-name">verifyCartSum</span>
+                  <div class="stack-trace">java.lang.AssertionError: Cart total should be 2400 when two sonyviaoi5 and nokialumina 1520 are added expected [2400] but found [4800]
+	at pages.AddToCartPage.verifycartsum(AddToCartPage.java:157)
+	at tests.AddToCartTest.verifyCartSum(AddToCartTest.java:122)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyEmptyCart">
+                  </a> <!-- verifyEmptyCart -->
+                  <span class="method-name">verifyEmptyCart</span>
+                  <div class="stack-trace">java.lang.AssertionError: Cart total should be 0 when empty expected [0] but found []
+	at pages.AddToCartPage.verifyEmptyCart(AddToCartPage.java:133)
+	at tests.AddToCartTest.verifyEmptyCart(AddToCartTest.java:40)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyaddtoToCartPage">
+                  </a> <!-- verifyaddtoToCartPage -->
+                  <span class="method-name">verifyaddtoToCartPage</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	Expected alert did not appear
+	at tests.AddToCartTest.verifyaddtoToCartPage(AddToCartTest.java:60)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.ContactTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="EmptyEmailEmptyNameEmptyMsg">
+                  </a> <!-- EmptyEmailEmptyNameEmptyMsg -->
+                  <span class="method-name">EmptyEmailEmptyNameEmptyMsg</span>
+                  <div class="stack-trace">java.lang.AssertionError: Please fill in fields !!.. but got: Thanks for the message!! expected [true] but found [false]
+	at pages.ContactPage.EmptyEmailEmptyNameEmptyMessage(ContactPage.java:188)
+	at tests.ContactTest.EmptyEmailEmptyNameEmptyMsg(ContactTest.java:60)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="EmptyEmailNameMessage">
+                  </a> <!-- EmptyEmailNameMessage -->
+                  <span class="method-name">EmptyEmailNameMessage</span>
+                  <div class="stack-trace">java.lang.AssertionError: Please fill in email id !!.. but got: Thanks for the message!! expected [true] but found [false]
+	at pages.ContactPage.EmptyEmail(ContactPage.java:106)
+	at tests.ContactTest.EmptyEmailNameMessage(ContactTest.java:47)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="InvalidEmail">
+                  </a> <!-- InvalidEmail -->
+                  <span class="method-name">InvalidEmail</span>
+                  <div class="stack-trace">java.lang.AssertionError: Please fill in fields !!.. but got: Thanks for the message!! expected [true] but found [false]
+	at pages.ContactPage.EmptyEmailEmptyNameEmptyMessage(ContactPage.java:188)
+	at tests.ContactTest.InvalidEmail(ContactTest.java:73)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.SignupTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="closeSignup">
+                  </a> <!-- closeSignup -->
+                  <span class="method-name">closeSignup</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="duplicatevalidusername">
+                  </a> <!-- duplicatevalidusername -->
+                  <span class="method-name">duplicatevalidusername</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="emptypsw">
+                  </a> <!-- emptypsw -->
+                  <span class="method-name">emptypsw</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="emptyusername">
+                  </a> <!-- emptyusername -->
+                  <span class="method-name">emptyusername</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifySignupWindow">
+                  </a> <!-- verifySignupWindow -->
+                  <span class="method-name">verifySignupWindow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.AboutTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNavigationToAboutPage">
+                  </a> <!-- verifyNavigationToAboutPage -->
+                  <span class="method-name">verifyNavigationToAboutPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifytestVideoPlayback">
+                  </a> <!-- verifytestVideoPlayback -->
+                  <span class="method-name">verifytestVideoPlayback</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.MonitorTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="VerifyProduct_Details">
+                  </a> <!-- VerifyProduct_Details -->
+                  <span class="method-name">VerifyProduct_Details</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Verify_scroll">
+                  </a> <!-- Verify_scroll -->
+                  <span class="method-name">Verify_scroll</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyContentsOfLaptopPage">
+                  </a> <!-- verifyContentsOfLaptopPage -->
+                  <span class="method-name">verifyContentsOfLaptopPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNavigationToPhonePage">
+                  </a> <!-- verifyNavigationToPhonePage -->
+                  <span class="method-name">verifyNavigationToPhonePage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductTile">
+                  </a> <!-- verifyProductTile -->
+                  <span class="method-name">verifyProductTile</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -181,6 +716,214 @@
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.PhonesTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="VerifyPhone_Details">
+                  </a> <!-- VerifyPhone_Details -->
+                  <span class="method-name">VerifyPhone_Details</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Verify_scroll">
+                  </a> <!-- Verify_scroll -->
+                  <span class="method-name">Verify_scroll</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyContentsOfPhonePage">
+                  </a> <!-- verifyContentsOfPhonePage -->
+                  <span class="method-name">verifyContentsOfPhonePage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNavigationToPhonePage">
+                  </a> <!-- verifyNavigationToPhonePage -->
+                  <span class="method-name">verifyNavigationToPhonePage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNextbuttonWorks">
+                  </a> <!-- verifyNextbuttonWorks -->
+                  <span class="method-name">verifyNextbuttonWorks</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPreviousbuttonOnFirstPage">
+                  </a> <!-- verifyPreviousbuttonOnFirstPage -->
+                  <span class="method-name">verifyPreviousbuttonOnFirstPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductTile">
+                  </a> <!-- verifyProductTile -->
+                  <span class="method-name">verifyProductTile</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.LaptopTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="VerifyProduct_Details">
+                  </a> <!-- VerifyProduct_Details -->
+                  <span class="method-name">VerifyProduct_Details</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Verify_scroll">
+                  </a> <!-- Verify_scroll -->
+                  <span class="method-name">Verify_scroll</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyContentsOfLaptopPage">
+                  </a> <!-- verifyContentsOfLaptopPage -->
+                  <span class="method-name">verifyContentsOfLaptopPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNavigationToLaptopPage">
+                  </a> <!-- verifyNavigationToLaptopPage -->
+                  <span class="method-name">verifyNavigationToLaptopPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNextbuttonWorks">
+                  </a> <!-- verifyNextbuttonWorks -->
+                  <span class="method-name">verifyNextbuttonWorks</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductTile">
+                  </a> <!-- verifyProductTile -->
+                  <span class="method-name">verifyProductTile</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.AddToCartTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNavigationToCartPage">
+                  </a> <!-- verifyNavigationToCartPage -->
+                  <span class="method-name">verifyNavigationToCartPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyaddingmultipleproductstoToCartPage">
+                  </a> <!-- verifyaddingmultipleproductstoToCartPage -->
+                  <span class="method-name">verifyaddingmultipleproductstoToCartPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyloginAddtoToCartPage">
+                  </a> <!-- verifyloginAddtoToCartPage -->
+                  <span class="method-name">verifyloginAddtoToCartPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.ContactTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="ValidEmailNameMessage">
+                  </a> <!-- ValidEmailNameMessage -->
+                  <span class="method-name">ValidEmailNameMessage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="close">
+                  </a> <!-- close -->
+                  <span class="method-name">close</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNavigationToContactPage">
+                  </a> <!-- verifyNavigationToContactPage -->
+                  <span class="method-name">verifyNavigationToContactPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.HmTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAboutModal">
+                  </a> <!-- verifyAboutModal -->
+                  <span class="method-name">verifyAboutModal</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyContactModal">
+                  </a> <!-- verifyContactModal -->
+                  <span class="method-name">verifyContactModal</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHomePageLoad">
+                  </a> <!-- verifyHomePageLoad -->
+                  <span class="method-name">verifyHomePageLoad</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNavBarLinks">
+                  </a> <!-- verifyNavBarLinks -->
+                  <span class="method-name">verifyNavBarLinks</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductCategories">
+                  </a> <!-- verifyProductCategories -->
+                  <span class="method-name">verifyProductCategories</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
         </div> <!-- panel Suite -->
         <div panel-name="test-xml-Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
@@ -194,6 +937,14 @@
   &lt;test thread-count=&quot;1&quot; name=&quot;Test&quot;&gt;
     &lt;classes&gt;
       &lt;class name=&quot;tests.LoginTest&quot;/&gt;
+      &lt;class name=&quot;tests.AboutTest&quot;/&gt;
+      &lt;class name=&quot;tests.ContactTest&quot;/&gt;
+      &lt;class name=&quot;tests.HmTest&quot;/&gt;
+      &lt;class name=&quot;tests.LaptopTest&quot;/&gt;
+      &lt;class name=&quot;tests.MonitorTest&quot;/&gt;
+      &lt;class name=&quot;tests.PhonesTest&quot;/&gt;
+      &lt;class name=&quot;tests.SignupTest&quot;/&gt;
+      &lt;class name=&quot;tests.AddToCartTest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Test --&gt;
 &lt;/suite&gt; &lt;!-- Suite --&gt;
@@ -207,7 +958,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Test (1 class)</span>
+                <span class="test-name">Test (9 classes)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -233,32 +984,220 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(5);
+data.addRows(52);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'verifyvalidLoginWindow')
+data.setCell(0, 1, 'logoutAccount')
 data.setCell(0, 2, 'tests.LoginTest')
-data.setCell(0, 3, 4354);
+data.setCell(0, 3, 37396);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'logoutAccount')
-data.setCell(1, 2, 'tests.LoginTest')
-data.setCell(1, 3, 4025);
+data.setCell(1, 1, 'verifyProductTile')
+data.setCell(1, 2, 'tests.LaptopTest')
+data.setCell(1, 3, 22826);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'verifyinvalidusernameLogin')
-data.setCell(2, 2, 'tests.LoginTest')
-data.setCell(2, 3, 2207);
+data.setCell(2, 1, 'verifyProductTile')
+data.setCell(2, 2, 'tests.PhonesTest')
+data.setCell(2, 3, 17843);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'verifyLoginWindow')
-data.setCell(3, 2, 'tests.LoginTest')
-data.setCell(3, 3, 2107);
+data.setCell(3, 1, 'VerifyPhone_Details')
+data.setCell(3, 2, 'tests.PhonesTest')
+data.setCell(3, 3, 16300);
 data.setCell(4, 0, 4)
-data.setCell(4, 1, 'emptyUsernamePasswordlogin')
-data.setCell(4, 2, 'tests.LoginTest')
-data.setCell(4, 3, 1481);
+data.setCell(4, 1, 'verifyNextbuttonWorks')
+data.setCell(4, 2, 'tests.PhonesTest')
+data.setCell(4, 3, 16095);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifySignupWindow')
+data.setCell(5, 2, 'tests.SignupTest')
+data.setCell(5, 3, 15842);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifyContentsOfLaptopPage')
+data.setCell(6, 2, 'tests.MonitorTest')
+data.setCell(6, 3, 15018);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyCartSum')
+data.setCell(7, 2, 'tests.AddToCartTest')
+data.setCell(7, 3, 11910);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'InvalidEmail')
+data.setCell(8, 2, 'tests.ContactTest')
+data.setCell(8, 3, 8991);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'verifyaddingmultipleproductstoToCartPage')
+data.setCell(9, 2, 'tests.AddToCartTest')
+data.setCell(9, 3, 8234);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifyloginAddtoToCartPage')
+data.setCell(10, 2, 'tests.AddToCartTest')
+data.setCell(10, 3, 7849);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'VerifyProduct_Details')
+data.setCell(11, 2, 'tests.LaptopTest')
+data.setCell(11, 3, 7208);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'verifyNavigationToLaptopPage')
+data.setCell(12, 2, 'tests.LaptopTest')
+data.setCell(12, 3, 4847);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'verifyvalidLoginWindow')
+data.setCell(13, 2, 'tests.LoginTest')
+data.setCell(13, 3, 4026);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'Verify_scroll')
+data.setCell(14, 2, 'tests.PhonesTest')
+data.setCell(14, 3, 3510);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'verifyLoginWindow')
+data.setCell(15, 2, 'tests.LoginTest')
+data.setCell(15, 3, 3501);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'VerifyProduct_Details')
+data.setCell(16, 2, 'tests.MonitorTest')
+data.setCell(16, 3, 3354);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'validusername')
+data.setCell(17, 2, 'tests.SignupTest')
+data.setCell(17, 3, 3287);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'longusername')
+data.setCell(18, 2, 'tests.SignupTest')
+data.setCell(18, 3, 3281);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'verifyProductTile')
+data.setCell(19, 2, 'tests.MonitorTest')
+data.setCell(19, 3, 3165);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'verifyNavigationToAboutPage')
+data.setCell(20, 2, 'tests.AboutTest')
+data.setCell(20, 3, 2705);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'EmptyEmailEmptyNameEmptyMsg')
+data.setCell(21, 2, 'tests.ContactTest')
+data.setCell(21, 3, 2511);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'close')
+data.setCell(22, 2, 'tests.ContactTest')
+data.setCell(22, 3, 2413);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'weakpassword')
+data.setCell(23, 2, 'tests.SignupTest')
+data.setCell(23, 3, 2406);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'verifyPreviousbuttonOnFirstPage')
+data.setCell(24, 2, 'tests.LaptopTest')
+data.setCell(24, 3, 1980);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'verifyinvalidusernameLogin')
+data.setCell(25, 2, 'tests.LoginTest')
+data.setCell(25, 3, 1962);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'verifyPreviousbuttonOnFirstPage')
+data.setCell(26, 2, 'tests.MonitorTest')
+data.setCell(26, 3, 1917);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'duplicatevalidusername')
+data.setCell(27, 2, 'tests.SignupTest')
+data.setCell(27, 3, 1857);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'EmptyEmailNameMessage')
+data.setCell(28, 2, 'tests.ContactTest')
+data.setCell(28, 3, 1712);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'Verify_scroll')
+data.setCell(29, 2, 'tests.MonitorTest')
+data.setCell(29, 3, 1640);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'closeSignup')
+data.setCell(30, 2, 'tests.SignupTest')
+data.setCell(30, 3, 1557);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'ValidEmailNameMessage')
+data.setCell(31, 2, 'tests.ContactTest')
+data.setCell(31, 3, 1518);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'Verify_scroll')
+data.setCell(32, 2, 'tests.LaptopTest')
+data.setCell(32, 3, 1508);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'verifyContactModal')
+data.setCell(33, 2, 'tests.HmTest')
+data.setCell(33, 3, 1502);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'verifyNavigationToPhonePage')
+data.setCell(34, 2, 'tests.PhonesTest')
+data.setCell(34, 3, 1464);
+data.setCell(35, 0, 35)
+data.setCell(35, 1, 'verifyAboutModal')
+data.setCell(35, 2, 'tests.HmTest')
+data.setCell(35, 3, 1447);
+data.setCell(36, 0, 36)
+data.setCell(36, 1, 'emptypsw')
+data.setCell(36, 2, 'tests.SignupTest')
+data.setCell(36, 3, 1391);
+data.setCell(37, 0, 37)
+data.setCell(37, 1, 'verifyNavigationToPhonePage')
+data.setCell(37, 2, 'tests.MonitorTest')
+data.setCell(37, 3, 1387);
+data.setCell(38, 0, 38)
+data.setCell(38, 1, 'emptyusername')
+data.setCell(38, 2, 'tests.SignupTest')
+data.setCell(38, 3, 1346);
+data.setCell(39, 0, 39)
+data.setCell(39, 1, 'emptyUsernamePasswordlogin')
+data.setCell(39, 2, 'tests.LoginTest')
+data.setCell(39, 3, 1276);
+data.setCell(40, 0, 40)
+data.setCell(40, 1, 'verifyNavigationToCartPage')
+data.setCell(40, 2, 'tests.AddToCartTest')
+data.setCell(40, 3, 1238);
+data.setCell(41, 0, 41)
+data.setCell(41, 1, 'verifyContentsOfLaptopPage')
+data.setCell(41, 2, 'tests.LaptopTest')
+data.setCell(41, 3, 1001);
+data.setCell(42, 0, 42)
+data.setCell(42, 1, 'verifytestVideoPlayback')
+data.setCell(42, 2, 'tests.AboutTest')
+data.setCell(42, 3, 958);
+data.setCell(43, 0, 43)
+data.setCell(43, 1, 'verifyaddtoToCartPage')
+data.setCell(43, 2, 'tests.AddToCartTest')
+data.setCell(43, 3, 935);
+data.setCell(44, 0, 44)
+data.setCell(44, 1, 'verifyNextbuttonWorks')
+data.setCell(44, 2, 'tests.LaptopTest')
+data.setCell(44, 3, 931);
+data.setCell(45, 0, 45)
+data.setCell(45, 1, 'verifyContentsOfPhonePage')
+data.setCell(45, 2, 'tests.PhonesTest')
+data.setCell(45, 3, 919);
+data.setCell(46, 0, 46)
+data.setCell(46, 1, 'verifyNavigationToContactPage')
+data.setCell(46, 2, 'tests.ContactTest')
+data.setCell(46, 3, 877);
+data.setCell(47, 0, 47)
+data.setCell(47, 1, 'verifyPreviousbuttonOnFirstPage')
+data.setCell(47, 2, 'tests.PhonesTest')
+data.setCell(47, 3, 873);
+data.setCell(48, 0, 48)
+data.setCell(48, 1, 'verifyProductCategories')
+data.setCell(48, 2, 'tests.HmTest')
+data.setCell(48, 3, 674);
+data.setCell(49, 0, 49)
+data.setCell(49, 1, 'verifyEmptyCart')
+data.setCell(49, 2, 'tests.AddToCartTest')
+data.setCell(49, 3, 610);
+data.setCell(50, 0, 50)
+data.setCell(50, 1, 'verifyNavBarLinks')
+data.setCell(50, 2, 'tests.HmTest')
+data.setCell(50, 3, 253);
+data.setCell(51, 0, 51)
+data.setCell(51, 1, 'verifyHomePageLoad')
+data.setCell(51, 2, 'tests.HmTest')
+data.setCell(51, 3, 23);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 14 seconds</span>
+              <span class="suite-total-time">Total running time: 4 minutes</span>
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -273,9 +1212,72 @@ return data;
         </div> <!-- panel -->
         <div panel-name="ignored-methods-Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">0 ignored methods</span>
+            <span class="header-content">14 ignored methods</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.SignupTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">closeBrowser</span>
+                <br/>
+                <span class="ignored-method-name">launchBrowser</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.AboutTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">launchBrowser</span>
+                <br/>
+                <span class="ignored-method-name">closeBrowser</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.MonitorTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">launchBrowser</span>
+                <br/>
+                <span class="ignored-method-name">closeBrowser</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.PhonesTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">launchBrowser</span>
+                <br/>
+                <span class="ignored-method-name">closeBrowser</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.LaptopTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">launchBrowser</span>
+                <br/>
+                <span class="ignored-method-name">closeBrowser</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.AddToCartTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">launchBrowser</span>
+                <br/>
+                <span class="ignored-method-name">closeBrowser</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.ContactTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">launchBrowser</span>
+                <br/>
+                <span class="ignored-method-name">closeBrowser</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="chronological-Suite" class="panel">
@@ -291,27 +1293,272 @@ return data;
               </div> <!-- configuration-suite before -->
               <div class="test-method">
                 <span class="method-name">verifyLoginWindow</span>
-                <span class="method-start">3152 ms</span>
+                <span class="method-start">4148 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifyvalidLoginWindow</span>
-                <span class="method-start">5269 ms</span>
+                <span class="method-start">7659 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifyinvalidusernameLogin</span>
-                <span class="method-start">9629 ms</span>
+                <span class="method-start">11695 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">emptyUsernamePasswordlogin</span>
-                <span class="method-start">11847 ms</span>
+                <span class="method-start">13667 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">logoutAccount</span>
-                <span class="method-start">13336 ms</span>
+                <span class="method-start">14948 ms</span>
               </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.AboutTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyNavigationToAboutPage</span>
+                <span class="method-start">52344 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifytestVideoPlayback</span>
+                <span class="method-start">55052 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.ContactTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyNavigationToContactPage</span>
+                <span class="method-start">56014 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">ValidEmailNameMessage</span>
+                <span class="method-start">56896 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">EmptyEmailNameMessage</span>
+                <span class="method-start">58419 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">EmptyEmailEmptyNameEmptyMsg</span>
+                <span class="method-start">60139 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">InvalidEmail</span>
+                <span class="method-start">62662 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">close</span>
+                <span class="method-start">71660 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.HmTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">74076 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyHomePageLoad</span>
+                <span class="method-start">91762 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyNavBarLinks</span>
+                <span class="method-start">91789 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyProductCategories</span>
+                <span class="method-start">92042 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyContactModal</span>
+                <span class="method-start">92716 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyAboutModal</span>
+                <span class="method-start">94221 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">95671 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.LaptopTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyNavigationToLaptopPage</span>
+                <span class="method-start">96043 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyContentsOfLaptopPage</span>
+                <span class="method-start">100897 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyPreviousbuttonOnFirstPage</span>
+                <span class="method-start">101901 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyNextbuttonWorks</span>
+                <span class="method-start">103883 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyProductTile</span>
+                <span class="method-start">104820 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">VerifyProduct_Details</span>
+                <span class="method-start">127646 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">Verify_scroll</span>
+                <span class="method-start">134857 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.MonitorTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyNavigationToPhonePage</span>
+                <span class="method-start">136365 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyContentsOfLaptopPage</span>
+                <span class="method-start">137759 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyPreviousbuttonOnFirstPage</span>
+                <span class="method-start">152780 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyProductTile</span>
+                <span class="method-start">154700 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">VerifyProduct_Details</span>
+                <span class="method-start">157871 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">Verify_scroll</span>
+                <span class="method-start">161230 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.PhonesTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyNavigationToPhonePage</span>
+                <span class="method-start">162877 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyContentsOfPhonePage</span>
+                <span class="method-start">164344 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyPreviousbuttonOnFirstPage</span>
+                <span class="method-start">165263 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyNextbuttonWorks</span>
+                <span class="method-start">166139 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyProductTile</span>
+                <span class="method-start">182239 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">Verify_scroll</span>
+                <span class="method-start">200085 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">VerifyPhone_Details</span>
+                <span class="method-start">203604 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.SignupTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifySignupWindow</span>
+                <span class="method-start">219905 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">validusername</span>
+                <span class="method-start">235747 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">duplicatevalidusername</span>
+                <span class="method-start">239037 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">emptyusername</span>
+                <span class="method-start">240897 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">emptypsw</span>
+                <span class="method-start">242247 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">weakpassword</span>
+                <span class="method-start">243644 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">longusername</span>
+                <span class="method-start">246053 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">closeSignup</span>
+                <span class="method-start">249339 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.AddToCartTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyNavigationToCartPage</span>
+                <span class="method-start">250896 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyEmptyCart</span>
+                <span class="method-start">252138 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyaddtoToCartPage</span>
+                <span class="method-start">252755 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyaddingmultipleproductstoToCartPage</span>
+                <span class="method-start">253699 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyloginAddtoToCartPage</span>
+                <span class="method-start">261935 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyCartSum</span>
+                <span class="method-start">269787 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.LoginTest</div> <!-- chronological-class-name -->
               <div class="configuration-suite after">
                 <span class="method-name">closeBrowser</span>
-                <span class="method-start">17709 ms</span>
+                <span class="method-start">281847 ms</span>
               </div> <!-- configuration-suite after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
